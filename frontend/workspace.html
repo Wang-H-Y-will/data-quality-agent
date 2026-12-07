@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>日活日报诊断</title>
+    <link rel="stylesheet" href="/frontend/styles/base.css">
+    <link rel="stylesheet" href="/frontend/styles/dashboard.css">
+    <link rel="stylesheet" href="/frontend/styles/followup.css">
+    <script type="module" src="/frontend/main.js"></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="content-frame topbar-inner">
+            <a class="brand" href="/" aria-label="数据质量工作台首页">
+                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+                数据质量工作台
+            </a>
+            <nav aria-label="页面导航">
+                <a href="#diagnosis">诊断结果</a>
+                <a id="evidence-navigation" href="#evidence" hidden>证据</a>
+                <a href="#history">历史记录</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <div class="content-frame hero-inner">
+                <h1 id="page-title">日活日报诊断</h1>
+                <p>核对日活变化，追溯清洗与发布证据。</p>
+                <form id="diagnosis-form" class="diagnosis-form">
+                    <div class="form-field">
+                        <label for="diagnosis-date">待查日期 <span>UTC</span></label>
+                        <input id="diagnosis-date" type="date" required>
+                    </div>
+                    <button id="diagnosis-submit" class="button button-primary" type="submit">开始诊断</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="diagnosis" class="diagnosis-tile" aria-labelledby="diagnosis-heading">
+            <div class="content-frame diagnosis-inner">
+                <header class="section-heading diagnosis-heading">
+                    <div>
+                        <h2 id="diagnosis-heading">诊断概览</h2>
+                        <p id="diagnosis-meta" class="meta" hidden></p>
+                    </div>
+                    <span id="diagnosis-badge" class="badge" hidden></span>
+                </header>
+                <p id="diagnosis-notice" class="notice" role="status" hidden></p>
+                <p id="diagnosis-empty" class="empty-state">选择待查日期发起诊断，或打开一份历史报告。</p>
+                <div id="diagnosis-content" hidden>
+                    <div class="overview">
+                        <div class="finding" id="finding-box">
+                            <h3 id="finding-title"></h3>
+                            <p id="finding-summary"></p>
+                        </div>
+                        <dl id="diagnosis-metrics" class="metrics">
+                            <div><dt>前 7 天日活基线</dt><dd id="baseline-dau"></dd></div>
+                            <div><dt>日报日活</dt><dd id="report-dau"></dd></div>
+                            <div><dt>较基线变化</dt><dd id="dau-change"></dd></div>
+                        </dl>
+                    </div>
+                    <section id="model-explanation" class="model-explanation" aria-labelledby="model-explanation-heading" hidden>
+                        <h3 id="model-explanation-heading">模型解释</h3>
+                        <p id="model-explanation-meta" class="model-explanation-meta" hidden></p>
+                        <p id="model-explanation-text"></p>
+                        <ul id="model-explanation-facts" class="model-explanation-facts"></ul>
+                    </section>
+                    <section id="layers" class="layers" aria-labelledby="layers-heading" hidden>
+                        <h3 id="layers-heading">四层人数</h3>
+                        <ol id="layer-stages" class="steps"></ol>
+                    </section>
+                    <section id="missing-sources" class="missing-sources" aria-labelledby="missing-sources-heading" hidden>
+                        <h3 id="missing-sources-heading">缺失用户来源</h3>
+                        <ul id="missing-source-stages" class="missing-source-stages"></ul>
+                        <p id="missing-source-overlap" class="missing-source-note" hidden>同一用户可能涉及多个来源，各来源人数可重叠。</p>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-frame workspace-grid">
+            <section id="diagnosis-followup" class="panel followup-panel" aria-labelledby="followup-heading" hidden>
+                <header class="followup-header">
+                    <span class="followup-mark" aria-hidden="true"></span>
+                    <h2 id="followup-heading">追问这份报告</h2>
+                </header>
+                <ul id="followup-turns" class="followup-turns" aria-live="polite"></ul>
+                <div class="followup-composer">
+                    <div id="followup-suggestions" class="followup-suggestions" role="group" aria-label="常见追问">
+                        <button class="followup-pill" type="button" data-question="为什么判定为异常？">
+                            为什么异常<span class="followup-arrow" aria-hidden="true"></span>
+                        </button>
+                        <button class="followup-pill" type="button" data-question="缺失用户来自哪些渠道？">
+                            缺失来源<span class="followup-arrow" aria-hidden="true"></span>
+                        </button>
+                        <button class="followup-pill" type="button" data-question="还需要补哪些证据？">
+                            缺哪些证据<span class="followup-arrow" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <form id="followup-form" class="followup-form">
+                        <label class="followup-field" for="followup-question">
+                            <span>关于当前报告的问题</span>
+                            <input id="followup-question" type="text" autocomplete="off" maxlength="200" required
+                                placeholder="例如，名单为什么不同？">
+                        </label>
+                        <button id="followup-send" class="followup-pill followup-send" type="submit">
+                            发送<span class="followup-arrow" aria-hidden="true"></span>
+                        </button>
+                    </form>
+                    <p id="followup-notice" class="notice" role="status" hidden></p>
+                </div>
+            </section>
+
+            <section id="evidence" class="panel evidence-panel" aria-labelledby="evidence-heading" hidden>
+                <header class="section-heading">
+                    <h2 id="evidence-heading">诊断证据</h2>
+                </header>
+                <section id="lineage" class="lineage-section" aria-labelledby="lineage-heading" hidden>
+                    <h3 id="lineage-heading">日报批次追溯</h3>
+                    <ol id="lineage-stages" class="steps"></ol>
+                    <p id="lineage-meta" class="lineage-meta"></p>
+                </section>
+                <div id="evidence-items" class="evidence-items"></div>
+            </section>
+
+            <aside id="history" class="panel history-panel" aria-labelledby="history-heading">
+                <header class="section-heading">
+                    <div>
+                        <h2 id="history-heading">历史诊断</h2>
+                        <p class="meta">最近 20 条</p>
+                    </div>
+                </header>
+                <form id="history-form" class="history-form">
+                    <div class="form-field">
+                        <label for="history-date">按待查日期筛选</label>
+                        <input id="history-date" type="date">
+                    </div>
+                    <button class="button button-secondary" type="submit">筛选</button>
+                    <button id="history-reset" class="button button-quiet" type="button">清除</button>
+                </form>
+                <p id="history-notice" class="notice" role="status" hidden></p>
+                <div id="history-results" class="history-results" hidden>
+                    <table class="data-table history-table">
+                        <thead><tr><th>待查日期 / 执行时间</th><th>诊断结论</th></tr></thead>
+                        <tbody id="history-rows"></tbody>
+                    </table>
+                </div>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

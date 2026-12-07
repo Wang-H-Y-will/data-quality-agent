@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.sqlite3*
+.runtime/
+
+# 本地搭建流程笔记，不纳入仓库
+/后端项目搭建流程.md

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="按 UTC 统计日诊断 SaaS 日活日报，追溯采集、清洗和发布的查询证据。">
+    <title>日活日报诊断 Agent</title>
+    <link rel="preload" href="/frontend/fonts/instrument-sans-variable.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="/frontend/styles/landing.css">
+    <script type="module" src="/frontend/landing.js"></script>
+</head>
+<body class="landing">
+    <header class="site-nav">
+        <div class="site-frame nav-frame">
+            <a class="wordmark" href="/" aria-label="日活诊断 Agent 首页">
+                <span class="wordmark-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+                日活诊断 <span class="wordmark-suffix">Agent</span>
+            </a>
+            <nav class="desktop-navigation" aria-label="主导航">
+                <a href="#case">演示案例</a>
+                <a href="#workflow">诊断流程</a>
+                <a href="#findings">结论标准</a>
+            </nav>
+            <a class="pill pill-primary pill-small nav-action" href="/workspace">
+                打开诊断台 <span class="pill-arrow" aria-hidden="true"></span>
+            </a>
+            <details class="mobile-navigation" id="mobile-navigation">
+                <summary aria-label="打开导航"><span class="menu-icon" aria-hidden="true"></span></summary>
+                <nav aria-label="主导航">
+                    <a href="#case">演示案例</a>
+                    <a href="#workflow">诊断流程</a>
+                    <a href="#findings">结论标准</a>
+                    <a href="/workspace">打开诊断台</a>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <div class="site-frame page-grid">
+            <section class="hero" aria-labelledby="landing-title">
+                <div class="hero-copy">
+                    <h1 id="landing-title"><span>日活下降，</span><wbr><span>哪一步出了问题？</span></h1>
+                    <p>对照原始事件、清洗批次和日报，找出差异发生在哪一层。</p>
+                    <div class="hero-actions">
+                        <a class="pill pill-primary" href="/workspace">
+                            打开诊断台 <span class="pill-arrow" aria-hidden="true"></span>
+                        </a>
+                        <a class="pill pill-secondary" href="#case">
+                            查看演示案例 <span class="pill-arrow" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </div>
+    
+                <div class="showcase-stage" id="case">
+                    <div class="showcase-tray">
+                        <section class="showcase-panel" aria-labelledby="showcase-title" data-showcase>
+                            <header class="showcase-header">
+                                <h2 id="showcase-title">日报异常演示</h2>
+                                <time datetime="2026-12-02">2026-12-02 · UTC</time>
+                            </header>
+    
+                            <div class="showcase-tabs" role="tablist" aria-label="诊断证据视图">
+                                <button type="button" role="tab" id="tab-counts" aria-controls="panel-counts" aria-selected="true">
+                                    <span class="tab-icon icon-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                                    四层人数
+                                </button>
+                                <button type="button" role="tab" id="tab-lineage" aria-controls="panel-lineage" aria-selected="false" tabindex="-1">
+                                    <span class="tab-icon icon-batches" aria-hidden="true"></span>
+                                    批次追溯
+                                </button>
+                                <button type="button" role="tab" id="tab-replay" aria-controls="panel-replay" aria-selected="false" tabindex="-1">
+                                    <span class="tab-icon icon-check" aria-hidden="true"></span>
+                                    规则复算
+                                </button>
+                            </div>
+    
+                            <section class="showcase-body" id="panel-counts" role="tabpanel" aria-labelledby="tab-counts">
+                                <div class="showcase-content">
+                                    <div class="chart-heading">
+                                        <h3>四层日活人数</h3>
+                                        <span>单位 · 人</span>
+                                    </div>
+                                    <div class="chart" aria-label="原始层全部 100 人，截止前 100 人，清洗后 60 人，日报 60 人">
+                                        <ol class="chart-scale" aria-hidden="true">
+                                            <li>100</li><li>50</li><li>0</li>
+                                        </ol>
+                                        <ol class="chart-bars">
+                                            <li style="--count: 100%">
+                                                <div class="bar-space"><span class="bar-fill"><strong>100</strong></span></div>
+                                                <span class="bar-label">原始层全部</span>
+                                            </li>
+                                            <li style="--count: 100%">
+                                                <div class="bar-space"><span class="bar-fill"><strong>100</strong></span></div>
+                                                <span class="bar-label">截止前原始</span>
+                                            </li>
+                                            <li class="loss-stage" style="--count: 60%">
+                                                <div class="bar-space"><span class="bar-fill"><strong>60</strong></span></div>
+                                                <span class="bar-label">清洗后</span>
+                                            </li>
+                                            <li style="--count: 60%">
+                                                <div class="bar-space"><span class="bar-fill"><strong>60</strong></span></div>
+                                                <span class="bar-label">已发布日报</span>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                                <aside class="case-insight" aria-label="案例结论">
+                                    <p class="insight-label">确认少计</p>
+                                    <p class="insight-value">40 <span>人</span></p>
+                                    <p class="insight-copy">清洗规则误排除了 Mobile 端。</p>
+                                    <a class="pill pill-secondary pill-small" href="/workspace?day=2026-12-02">
+                                        诊断这个日期 <span class="pill-arrow" aria-hidden="true"></span>
+                                    </a>
+                                </aside>
+                            </section>
+    
+                            <section class="showcase-body" id="panel-lineage" role="tabpanel" aria-labelledby="tab-lineage" hidden>
+                                <div class="showcase-content">
+                                    <div class="chart-heading"><h3>日报引用的批次</h3></div>
+                                    <ol class="batch-flow">
+                                        <li><span>发布批次</span><strong>#24</strong></li>
+                                        <li><span>清洗批次</span><strong>#23</strong></li>
+                                        <li><span>采集批次</span><strong>#8</strong></li>
+                                    </ol>
+                                    <p class="panel-note">日报截点为 2026-12-03 00:00 UTC。</p>
+                                </div>
+                                <aside class="case-insight" aria-label="当次清洗规则">
+                                    <p class="insight-label">清洗批次规则</p>
+                                    <code class="insight-rule">source-exclusion-v1</code>
+                                    <p class="insight-copy">批次快照记录了来源排除条件与统计截点。</p>
+                                    <a class="pill pill-secondary pill-small" href="/workspace?day=2026-12-02">
+                                        核对批次证据 <span class="pill-arrow" aria-hidden="true"></span>
+                                    </a>
+                                </aside>
+                            </section>
+    
+                            <section class="showcase-body" id="panel-replay" role="tabpanel" aria-labelledby="tab-replay" hidden>
+                                <div class="showcase-content">
+                                    <div class="chart-heading"><h3>规则复算结果</h3></div>
+                                    <dl class="replay-result">
+                                        <div><dt>按日报口径应纳入</dt><dd>100 人</dd></div>
+                                        <div><dt>实际批次规则复算</dt><dd>60 人</dd></div>
+                                        <div><dt>复算与清洗名单逐用户一致</dt><dd>是</dd></div>
+                                    </dl>
+                                </div>
+                                <aside class="case-insight" aria-label="复算结论">
+                                    <p class="insight-label">根因已确认</p>
+                                    <p class="insight-copy">日报口径包含双端。用相同输入、截点和实际规则复算，得到与清洗批次一致的用户集合。</p>
+                                    <a class="pill pill-secondary pill-small" href="/workspace?day=2026-12-02">
+                                        查看复算证据 <span class="pill-arrow" aria-hidden="true"></span>
+                                    </a>
+                                </aside>
+                            </section>
+                        </section>
+                    </div>
+                </div>
+            </section>
+    
+            <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+                <header class="section-intro">
+                    <h2 id="workflow-title">从日报告警到可复查的证据</h2>
+                </header>
+                <div class="workflow-grid">
+                    <article class="workflow-cell">
+                        <span class="workflow-icon icon-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <h3>对照日报</h3>
+                        <p>核对前七天基线，识别下降告警、缺报和口径变化。</p>
+                    </article>
+                    <article class="workflow-cell">
+                        <span class="workflow-icon icon-batches" aria-hidden="true"></span>
+                        <h3>定位批次</h3>
+                        <p>从已发布日报追溯到实际清洗与采集批次，找出差异环节。</p>
+                    </article>
+                    <article class="workflow-cell">
+                        <span class="workflow-icon icon-check" aria-hidden="true"></span>
+                        <h3>复算规则</h3>
+                        <p>按当次规则复算用户集合，保存 SQL、参数和证据。</p>
+                    </article>
+                </div>
+            </section>
+
+        </div>
+
+        <section class="findings" id="findings" aria-labelledby="findings-title">
+            <div class="findings-inner">
+                <h2 id="findings-title">证据决定结论</h2>
+                <div class="findings-grid">
+                    <article>
+                        <h3>缺少规则快照</h3>
+                        <p>记录清洗差异和缺失用户，具体原因标为待确认。</p>
+                    </article>
+                    <article>
+                        <h3>日报口径变更</h3>
+                        <p>核对当天统计范围，历史降幅按同口径重算。</p>
+                    </article>
+                </div>
+                <a class="pill pill-wine" href="/workspace">
+                    按日期发起诊断 <span class="pill-arrow" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-frame site-footer">
+        <span>日活诊断 Agent</span>
+        <nav aria-label="更多入口">
+            <a href="/workspace">诊断台</a>
+            <a href="/docs">API 文档</a>
+        </nav>
+    </footer>
+</body>
+</html>

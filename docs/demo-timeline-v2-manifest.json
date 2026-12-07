@@ -1,0 +1,998 @@
+{
+  "baseline_days": 7,
+  "days": [
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-10-26",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-10-27T00:02:00+00:00",
+          "publish_run_id": 44,
+          "report_dau": 98
+        }
+      ],
+      "raw_dau": 98,
+      "report_dau": 98,
+      "source_users": {
+        "both": 12,
+        "mobile_only": 27,
+        "web_only": 59
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-10-27",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-10-28T00:02:00+00:00",
+          "publish_run_id": 46,
+          "report_dau": 99
+        }
+      ],
+      "raw_dau": 99,
+      "report_dau": 99,
+      "source_users": {
+        "both": 12,
+        "mobile_only": 30,
+        "web_only": 57
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-10-28",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-10-29T00:02:00+00:00",
+          "publish_run_id": 48,
+          "report_dau": 98
+        }
+      ],
+      "raw_dau": 98,
+      "report_dau": 98,
+      "source_users": {
+        "both": 16,
+        "mobile_only": 26,
+        "web_only": 56
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-10-29",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-10-30T00:02:00+00:00",
+          "publish_run_id": 50,
+          "report_dau": 103
+        }
+      ],
+      "raw_dau": 103,
+      "report_dau": 103,
+      "source_users": {
+        "both": 17,
+        "mobile_only": 26,
+        "web_only": 60
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-10-30",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-10-31T00:02:00+00:00",
+          "publish_run_id": 52,
+          "report_dau": 102
+        }
+      ],
+      "raw_dau": 102,
+      "report_dau": 102,
+      "source_users": {
+        "both": 18,
+        "mobile_only": 23,
+        "web_only": 61
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-10-31",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-11-01T00:02:00+00:00",
+          "publish_run_id": 54,
+          "report_dau": 91
+        }
+      ],
+      "raw_dau": 91,
+      "report_dau": 91,
+      "source_users": {
+        "both": 15,
+        "mobile_only": 25,
+        "web_only": 51
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-01",
+      "evidence": {},
+      "finding": null,
+      "phase": "baseline",
+      "publications": [
+        {
+          "finished_at": "2026-11-02T00:02:00+00:00",
+          "publish_run_id": 56,
+          "report_dau": 89
+        }
+      ],
+      "raw_dau": 89,
+      "report_dau": 89,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 28,
+        "web_only": 47
+      }
+    },
+    {
+      "baseline_dau": 97.14285714285714,
+      "case": "healthy",
+      "day": "2026-11-02",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-03T00:02:00+00:00",
+          "publish_run_id": 58,
+          "report_dau": 101
+        }
+      ],
+      "raw_dau": 101,
+      "report_dau": 101,
+      "source_users": {
+        "both": 12,
+        "mobile_only": 28,
+        "web_only": 61
+      }
+    },
+    {
+      "baseline_dau": 97.57142857142857,
+      "case": "healthy",
+      "day": "2026-11-03",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-04T00:02:00+00:00",
+          "publish_run_id": 60,
+          "report_dau": 102
+        }
+      ],
+      "raw_dau": 102,
+      "report_dau": 102,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 26,
+        "web_only": 62
+      }
+    },
+    {
+      "baseline_dau": 98.0,
+      "case": "late-arrival",
+      "day": "2026-11-04",
+      "evidence": {
+        "late_arrival_users": {
+          "missing_by_source": [
+            {
+              "missing_users": 21,
+              "source": "mobile"
+            }
+          ],
+          "missing_users": 21
+        }
+      },
+      "finding": "late_arrival",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-05T00:02:00+00:00",
+          "publish_run_id": 62,
+          "report_dau": 77
+        }
+      ],
+      "raw_dau": 98,
+      "report_dau": 77,
+      "source_users": {
+        "both": 15,
+        "mobile_only": 21,
+        "web_only": 62
+      }
+    },
+    {
+      "baseline_dau": 95.0,
+      "case": "healthy",
+      "day": "2026-11-05",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-06T00:02:00+00:00",
+          "publish_run_id": 64,
+          "report_dau": 102
+        }
+      ],
+      "raw_dau": 102,
+      "report_dau": 102,
+      "source_users": {
+        "both": 13,
+        "mobile_only": 25,
+        "web_only": 64
+      }
+    },
+    {
+      "baseline_dau": 94.85714285714286,
+      "case": "near-threshold-drop",
+      "day": "2026-11-06",
+      "evidence": {
+        "report_reconciliation": {
+          "trigger_reasons": [
+            "historical_drop_near_threshold"
+          ]
+        }
+      },
+      "finding": "raw_activity_drop",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-07T00:02:00+00:00",
+          "publish_run_id": 66,
+          "report_dau": 77
+        }
+      ],
+      "raw_dau": 77,
+      "report_dau": 77,
+      "source_users": {
+        "both": 9,
+        "mobile_only": 24,
+        "web_only": 44
+      }
+    },
+    {
+      "baseline_dau": 91.28571428571429,
+      "case": "healthy",
+      "day": "2026-11-07",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-08T00:02:00+00:00",
+          "publish_run_id": 68,
+          "report_dau": 92
+        }
+      ],
+      "raw_dau": 92,
+      "report_dau": 92,
+      "source_users": {
+        "both": 10,
+        "mobile_only": 25,
+        "web_only": 57
+      }
+    },
+    {
+      "baseline_dau": 91.42857142857143,
+      "case": "healthy",
+      "day": "2026-11-08",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-09T00:02:00+00:00",
+          "publish_run_id": 70,
+          "report_dau": 92
+        }
+      ],
+      "raw_dau": 92,
+      "report_dau": 92,
+      "source_users": {
+        "both": 11,
+        "mobile_only": 28,
+        "web_only": 53
+      }
+    },
+    {
+      "baseline_dau": 91.85714285714286,
+      "case": "filter-loss",
+      "day": "2026-11-09",
+      "evidence": {
+        "cleaning_user_diff": {
+          "missing_by_source": [
+            {
+              "missing_users": 30,
+              "source": "mobile"
+            }
+          ],
+          "missing_users": 30
+        },
+        "replay_cleaning_rule": {
+          "matches_clean_users": true
+        }
+      },
+      "finding": "cleaning_rule_misfilter",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-10T00:02:00+00:00",
+          "publish_run_id": 72,
+          "report_dau": 67
+        }
+      ],
+      "raw_dau": 97,
+      "report_dau": 67,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 30,
+        "web_only": 53
+      }
+    },
+    {
+      "baseline_dau": 87.0,
+      "case": "below-alert-band",
+      "day": "2026-11-10",
+      "evidence": {
+        "report_reconciliation": {
+          "trigger_reasons": []
+        }
+      },
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-11T00:02:00+00:00",
+          "publish_run_id": 74,
+          "report_dau": 72
+        }
+      ],
+      "raw_dau": 72,
+      "report_dau": 72,
+      "source_users": {
+        "both": 10,
+        "mobile_only": 22,
+        "web_only": 40
+      }
+    },
+    {
+      "baseline_dau": 82.71428571428571,
+      "case": "healthy",
+      "day": "2026-11-11",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-12T00:02:00+00:00",
+          "publish_run_id": 76,
+          "report_dau": 97
+        }
+      ],
+      "raw_dau": 97,
+      "report_dau": 97,
+      "source_users": {
+        "both": 16,
+        "mobile_only": 27,
+        "web_only": 54
+      }
+    },
+    {
+      "baseline_dau": 85.57142857142857,
+      "case": "report-mismatch",
+      "day": "2026-11-12",
+      "evidence": {
+        "report_reconciliation": {
+          "report_minus_clean": -31,
+          "status": "mismatch"
+        }
+      },
+      "finding": "report_mismatch",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-13T00:02:00+00:00",
+          "publish_run_id": 78,
+          "report_dau": 69
+        }
+      ],
+      "raw_dau": 100,
+      "report_dau": 69,
+      "source_users": {
+        "both": 18,
+        "mobile_only": 31,
+        "web_only": 51
+      }
+    },
+    {
+      "baseline_dau": 80.85714285714286,
+      "case": "healthy",
+      "day": "2026-11-13",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-14T00:02:00+00:00",
+          "publish_run_id": 80,
+          "report_dau": 101
+        }
+      ],
+      "raw_dau": 101,
+      "report_dau": 101,
+      "source_users": {
+        "both": 15,
+        "mobile_only": 32,
+        "web_only": 54
+      }
+    },
+    {
+      "baseline_dau": 84.28571428571429,
+      "case": "healthy",
+      "day": "2026-11-14",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-15T00:02:00+00:00",
+          "publish_run_id": 82,
+          "report_dau": 90
+        }
+      ],
+      "raw_dau": 90,
+      "report_dau": 90,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 30,
+        "web_only": 46
+      }
+    },
+    {
+      "baseline_dau": 84.0,
+      "case": "healthy",
+      "day": "2026-11-15",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-16T00:02:00+00:00",
+          "publish_run_id": 84,
+          "report_dau": 89
+        }
+      ],
+      "raw_dau": 89,
+      "report_dau": 89,
+      "source_users": {
+        "both": 11,
+        "mobile_only": 29,
+        "web_only": 49
+      }
+    },
+    {
+      "baseline_dau": 83.57142857142857,
+      "case": "filter-loss-no-rule",
+      "day": "2026-11-16",
+      "evidence": {
+        "cleaning_user_diff": {
+          "missing_by_source": [
+            {
+              "missing_users": 35,
+              "source": "mobile"
+            }
+          ],
+          "missing_users": 35
+        }
+      },
+      "finding": "transform_loss",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-17T00:02:00+00:00",
+          "publish_run_id": 86,
+          "report_dau": 62
+        }
+      ],
+      "raw_dau": 97,
+      "report_dau": 62,
+      "source_users": {
+        "both": 12,
+        "mobile_only": 35,
+        "web_only": 50
+      }
+    },
+    {
+      "baseline_dau": 82.85714285714286,
+      "case": "healthy",
+      "day": "2026-11-17",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-18T00:02:00+00:00",
+          "publish_run_id": 88,
+          "report_dau": 104
+        }
+      ],
+      "raw_dau": 104,
+      "report_dau": 104,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 33,
+        "web_only": 57
+      }
+    },
+    {
+      "baseline_dau": 87.42857142857143,
+      "case": "healthy",
+      "day": "2026-11-18",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-19T00:02:00+00:00",
+          "publish_run_id": 90,
+          "report_dau": 103
+        }
+      ],
+      "raw_dau": 103,
+      "report_dau": 103,
+      "source_users": {
+        "both": 18,
+        "mobile_only": 29,
+        "web_only": 56
+      }
+    },
+    {
+      "baseline_dau": 88.28571428571429,
+      "case": "activity-drop",
+      "day": "2026-11-19",
+      "evidence": {},
+      "finding": "raw_activity_drop",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-20T00:02:00+00:00",
+          "publish_run_id": 92,
+          "report_dau": 62
+        }
+      ],
+      "raw_dau": 62,
+      "report_dau": 62,
+      "source_users": {
+        "both": 7,
+        "mobile_only": 14,
+        "web_only": 41
+      }
+    },
+    {
+      "baseline_dau": 87.28571428571429,
+      "case": "healthy",
+      "day": "2026-11-20",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-21T00:02:00+00:00",
+          "publish_run_id": 94,
+          "report_dau": 98
+        }
+      ],
+      "raw_dau": 98,
+      "report_dau": 98,
+      "source_users": {
+        "both": 11,
+        "mobile_only": 26,
+        "web_only": 61
+      }
+    },
+    {
+      "baseline_dau": 86.85714285714286,
+      "case": "healthy",
+      "day": "2026-11-21",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-22T00:02:00+00:00",
+          "publish_run_id": 96,
+          "report_dau": 89
+        }
+      ],
+      "raw_dau": 89,
+      "report_dau": 89,
+      "source_users": {
+        "both": 10,
+        "mobile_only": 22,
+        "web_only": 57
+      }
+    },
+    {
+      "baseline_dau": 86.71428571428571,
+      "case": "healthy",
+      "day": "2026-11-22",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-23T00:02:00+00:00",
+          "publish_run_id": 98,
+          "report_dau": 87
+        }
+      ],
+      "raw_dau": 87,
+      "report_dau": 87,
+      "source_users": {
+        "both": 12,
+        "mobile_only": 23,
+        "web_only": 52
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "missing-report",
+      "day": "2026-11-23",
+      "evidence": {},
+      "finding": "missing_report",
+      "phase": "evaluation",
+      "publications": [],
+      "raw_dau": 98,
+      "report_dau": null,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 27,
+        "web_only": 57
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-24",
+      "evidence": {},
+      "finding": "insufficient_history",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-25T00:02:00+00:00",
+          "publish_run_id": 101,
+          "report_dau": 101
+        }
+      ],
+      "raw_dau": 101,
+      "report_dau": 101,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 26,
+        "web_only": 61
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-25",
+      "evidence": {},
+      "finding": "insufficient_history",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-26T00:02:00+00:00",
+          "publish_run_id": 103,
+          "report_dau": 98
+        }
+      ],
+      "raw_dau": 98,
+      "report_dau": 98,
+      "source_users": {
+        "both": 15,
+        "mobile_only": 29,
+        "web_only": 54
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "report-mismatch",
+      "day": "2026-11-26",
+      "evidence": {
+        "report_reconciliation": {
+          "report_minus_clean": -35,
+          "status": "mismatch"
+        }
+      },
+      "finding": "report_mismatch",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-27T00:02:00+00:00",
+          "publish_run_id": 105,
+          "report_dau": 67
+        }
+      ],
+      "raw_dau": 102,
+      "report_dau": 67,
+      "source_users": {
+        "both": 13,
+        "mobile_only": 35,
+        "web_only": 54
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-27",
+      "evidence": {},
+      "finding": "insufficient_history",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-28T00:02:00+00:00",
+          "publish_run_id": 107,
+          "report_dau": 97
+        }
+      ],
+      "raw_dau": 97,
+      "report_dau": 97,
+      "source_users": {
+        "both": 16,
+        "mobile_only": 31,
+        "web_only": 50
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-28",
+      "evidence": {},
+      "finding": "insufficient_history",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-29T00:02:00+00:00",
+          "publish_run_id": 109,
+          "report_dau": 87
+        }
+      ],
+      "raw_dau": 87,
+      "report_dau": 87,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 26,
+        "web_only": 47
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-29",
+      "evidence": {},
+      "finding": "insufficient_history",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-11-30T00:02:00+00:00",
+          "publish_run_id": 111,
+          "report_dau": 86
+        }
+      ],
+      "raw_dau": 86,
+      "report_dau": 86,
+      "source_users": {
+        "both": 19,
+        "mobile_only": 25,
+        "web_only": 42
+      }
+    },
+    {
+      "baseline_dau": null,
+      "case": "healthy",
+      "day": "2026-11-30",
+      "evidence": {},
+      "finding": "insufficient_history",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-01T00:02:00+00:00",
+          "publish_run_id": 113,
+          "report_dau": 103
+        }
+      ],
+      "raw_dau": 103,
+      "report_dau": 103,
+      "source_users": {
+        "both": 19,
+        "mobile_only": 31,
+        "web_only": 53
+      }
+    },
+    {
+      "baseline_dau": 91.28571428571429,
+      "case": "healthy",
+      "day": "2026-12-01",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-02T00:02:00+00:00",
+          "publish_run_id": 115,
+          "report_dau": 104
+        }
+      ],
+      "raw_dau": 104,
+      "report_dau": 104,
+      "source_users": {
+        "both": 18,
+        "mobile_only": 35,
+        "web_only": 51
+      }
+    },
+    {
+      "baseline_dau": 91.71428571428571,
+      "case": "healthy",
+      "day": "2026-12-02",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-03T00:02:00+00:00",
+          "publish_run_id": 117,
+          "report_dau": 102
+        }
+      ],
+      "raw_dau": 102,
+      "report_dau": 102,
+      "source_users": {
+        "both": 16,
+        "mobile_only": 38,
+        "web_only": 48
+      }
+    },
+    {
+      "baseline_dau": 92.28571428571429,
+      "case": "republished",
+      "day": "2026-12-03",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-04T00:02:00+00:00",
+          "publish_run_id": 119,
+          "report_dau": 62
+        },
+        {
+          "finished_at": "2026-12-04T00:04:00+00:00",
+          "publish_run_id": 120,
+          "report_dau": 97
+        }
+      ],
+      "raw_dau": 97,
+      "report_dau": 97,
+      "source_users": {
+        "both": 11,
+        "mobile_only": 35,
+        "web_only": 51
+      }
+    },
+    {
+      "baseline_dau": 96.57142857142857,
+      "case": "healthy",
+      "day": "2026-12-04",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-05T00:02:00+00:00",
+          "publish_run_id": 122,
+          "report_dau": 97
+        }
+      ],
+      "raw_dau": 97,
+      "report_dau": 97,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 29,
+        "web_only": 54
+      }
+    },
+    {
+      "baseline_dau": 96.57142857142857,
+      "case": "healthy",
+      "day": "2026-12-05",
+      "evidence": {},
+      "finding": "no_anomaly",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-06T00:02:00+00:00",
+          "publish_run_id": 124,
+          "report_dau": 88
+        }
+      ],
+      "raw_dau": 88,
+      "report_dau": 88,
+      "source_users": {
+        "both": 14,
+        "mobile_only": 23,
+        "web_only": 51
+      }
+    },
+    {
+      "baseline_dau": 96.71428571428571,
+      "case": "filter-loss",
+      "day": "2026-12-06",
+      "evidence": {
+        "cleaning_user_diff": {
+          "missing_by_source": [
+            {
+              "missing_users": 24,
+              "source": "mobile"
+            }
+          ],
+          "missing_users": 24
+        },
+        "replay_cleaning_rule": {
+          "matches_clean_users": true
+        }
+      },
+      "finding": "cleaning_rule_misfilter",
+      "phase": "evaluation",
+      "publications": [
+        {
+          "finished_at": "2026-12-07T00:02:00+00:00",
+          "publish_run_id": 126,
+          "report_dau": 67
+        }
+      ],
+      "raw_dau": 91,
+      "report_dau": 67,
+      "source_users": {
+        "both": 12,
+        "mobile_only": 24,
+        "web_only": 55
+      }
+    }
+  ],
+  "end_day": "2026-12-06",
+  "seed": 20261206,
+  "start_day": "2026-10-26",
+  "version": 2
+}

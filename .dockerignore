@@ -1,0 +1,9 @@
+.git
+.venv
+.runtime
+**/__pycache__
+**/.env
+**/.env.*
+**/*.dump
+**/*.backup
+**/*.log
